@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Emi&Lu Boutique</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      background-color: #fff;
+    }
+
+    /* Logo */
+    .logo {
+      margin-top: 30px;
+    }
+
+    .logo img {
+      max-width: 220px; /* Se adapta al contenedor */
+      height: auto;
+    }
+
+    /* Caja del login */
+    .login-box {
+      border: 1px solid #ccc;
+      width: 350px;
+      margin: 30px auto;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      background-color: #fafafa;
+    }
+
+    .login-box h2 {
+      margin-bottom: 25px;
+      font-size: 20px;
+      color: #333;
+    }
+
+    .login-box label {
+      display: block;
+      text-align: left;
+      margin-bottom: 6px;
+      font-weight: bold;
+      font-size: 14px;
+      color: #444;
+    }
+
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 18px;
+      border: 1px solid #bbb;
+      border-radius: 5px;
+      background-color: #eee;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .login-box input[type="text"]:focus,
+    .login-box input[type="password"]:focus {
+      border-color: #2d5ca6;
+      outline: none;
+      background-color: #fff;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 12px;
+      background-color: #2d5ca6;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-box button:hover {
+      background-color: #1e4070;
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo -->
+  <div class="logo">
+    <img src="./img/logo.png" alt="">
+  </div>
+  <!-- Caja de inicio de sesión -->
+  <div class="login-box">
+    <h2>Inicio de sesión</h2>
+    
+    <form>
+      <label for="usuario">Usuario:</label>
+      <input type="text" id="usuario" name="usuario" placeholder="Ingresa tu usuario">
+
+      <label for="contraseña">Contraseña:</label>
+      <input type="password" id="contraseña" name="contraseña" placeholder="Ingresa tu contraseña">
+
+      <button type="submit">Ingresar</button>
+    </form>
+  </div>
+</body>
+</html>

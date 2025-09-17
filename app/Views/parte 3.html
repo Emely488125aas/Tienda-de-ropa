@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil de Usuario - Emi&Lu Boutique</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      text-align: center;
+    }
+
+    /* Logo */
+    .logo {
+      margin: 20px;
+    }
+
+    .logo img {
+      max-width: 220px;
+      height: auto;
+    }
+
+    /* Icono menú hamburguesa */
+    .menu {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+    /* Título */
+    h2 {
+      margin: 10px 0;
+      font-size: 22px;
+    }
+
+    /* Avatar */
+    .avatar {
+      margin: 15px 0;
+    }
+
+    .avatar img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background-color: #ccc;
+    }
+
+    /* Inputs */
+    .form-group {
+      margin: 10px auto;
+      width: 80%;
+      max-width: 350px;
+      text-align: left;
+    }
+
+    .form-group label {
+      font-weight: bold;
+      font-size: 14px;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 4px;
+      background-color: #d9d9d9;
+      font-size: 14px;
+    }
+
+    /* Opciones del menú */
+    .menu-option {
+      display: flex;
+      align-items: center;
+      justify-content: left;
+      width: 80%;
+      max-width: 350px;
+      margin: 10px auto;
+      padding: 10px;
+      background-color: #d9d9d9;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .menu-option img {
+      width: 22px;
+      height: 22px;
+      margin-right: 10px;
+    }
+
+    /* Botón de cerrar sesión */
+    .logout {
+      width: 80%;
+      max-width: 350px;
+      margin: 20px auto;
+      padding: 12px;
+      background-color: #000;
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .logout:hover {
+      background-color: #333;
+    }
+  </style>
+</head>
+<body>
+  <!-- Menú hamburguesa -->
+  <div class="menu">☰</div>
+
+  <!-- Logo -->
+  <div class="logo">
+    <img src="./img/logo.png" alt="">
+  </div>
+  </div>
+
+  <!-- Título -->
+  <h2>Usuario</h2>
+
+  <!-- Avatar -->
+  <div class="avatar">
+    <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Avatar Usuario">
+  </div>
+
+  <!-- Usuario -->
+  <div class="form-group">
+    <label for="usuario">Usuario:</label>
+    <input type="text" id="usuario">
+  </div>
+
+  <!-- Contraseña -->
+  <div class="form-group">
+    <label for="contraseña">Contraseña:</label>
+    <input type="password" id="contraseña">
+  </div>
+
+  <!-- Opciones -->
+  <div class="menu-option">
+    <img src="https://img.icons8.com/ios-filled/50/000000/purchase-order.png" alt="Historial">
+    Historial de compra
+  </div>
+
+  <div class="menu-option">
+    <img src="https://img.icons8.com/ios-filled/50/000000/marker.png" alt="Direcciones">
+    Direcciones guardadas
+  </div>
+
+  <div class="menu-option">
+    <img src="https://img.icons8.com/ios-filled/50/000000/bank-cards.png" alt="Pagos">
+    Opciones de pago guardadas
+  </div>
+
+  <div class="menu-option">
+    <img src="https://img.icons8.com/ios-filled/50/000000/settings.png" alt="Configuración">
+    Configuración de cuenta
+  </div>
+
+  <!-- Botón cerrar sesión -->
+  <button class="logout">Cerrar Sesión</button>
+</body>
+</html>
